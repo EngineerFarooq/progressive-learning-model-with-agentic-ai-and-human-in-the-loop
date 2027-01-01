@@ -1,0 +1,44 @@
+import './App.css';
+import React from 'react';
+import { AppProvider } from './context/AppContext';
+import { HashRouter as Router, Route, Routes } from 'react-router-dom';
+import LandingPage from './pages/LandingPage';
+import AssessmentPage from './pages/AssessmentPage';
+import AssessmentResultPage from './pages/AssessmentResultPage';
+import ScorePage from './pages/ScorePage';
+import Container from './components/Container';
+import VideoTutorialPage from './pages/VideoTutorialPage';
+import ApplicationPage from './pages/ApplicationPage';
+import HomePage from './pages/HomePage';
+import DemoPage from './pages/DemoPage';
+import UserExperienceSurveyPage from './pages/UserExperienceSurveyPage';
+import CookieComponent from './components/CookieComponent';
+import ChatbotWithToggle from './components/ChatbotWithToggle';
+
+// Main component that renders the form with multiple questions
+const App = () => {
+  return (
+    <Container>
+      <AppProvider>
+        <Router>
+          <CookieComponent>
+            <Routes>
+              <Route path="/" element={<LandingPage />} />
+              <Route path="/initial-survey" element={<AssessmentPage />} />
+              <Route path="/assessment-result" element={<AssessmentResultPage />} />
+              <Route path="/video-tutorial" element={<VideoTutorialPage />} />
+              <Route path="/score" element={<ScorePage />} />
+              <Route path="/application" element={<ApplicationPage />} />
+              <Route path="/homepage" element={<HomePage />} />
+              <Route path="/demo" element={<DemoPage />} />
+              <Route path="/user-experience-survey" element={<UserExperienceSurveyPage />} />
+            </Routes>
+            <ChatbotWithToggle />
+          </CookieComponent>
+        </Router>
+      </AppProvider>
+    </Container>
+  );
+};
+
+export default App;

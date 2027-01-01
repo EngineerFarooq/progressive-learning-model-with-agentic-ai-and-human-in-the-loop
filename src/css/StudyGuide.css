@@ -1,0 +1,16 @@
+.guide-toggle { position: fixed; bottom: 20px; right: 20px; z-index: 900; background: #376B7E; color: #fff; border: 2px solid #fff; border-radius: 30px; height: 52px; padding: 0 18px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); }
+.guide-window { position: fixed; bottom: 84px; right: 20px; z-index: 900; width: min(360px, calc(100vw - 24px)); background: #fff; color: #222; border: 1px solid #ccc; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35); overflow: hidden; }
+.guide-window[hidden] { display: none; }
+.guide-window .react-chatbot-kit-chat-container { width: 100%; }
+.guide-window .react-chatbot-kit-chat-inner-container { height: min(500px, calc(100vh - 110px)); }
+.guide-window .react-chatbot-kit-chat-message-container { height: calc(100% - 78px); box-sizing: border-box; }
+.guide-window .react-chatbot-kit-chat-bot-message { width: auto; max-width: 230px; margin-left: 8px; line-height: 1.4; text-align: left; }
+.guide-window .react-chatbot-kit-user-chat-message { max-width: 200px; text-align: left; margin-right: 8px; }
+.guide-window .react-chatbot-kit-chat-input { color: #222; }
+.guide-avatar { flex: none; width: 34px; height: 34px; border-radius: 50%; background: green; color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.guide-avatar.user { background: #555; }
+.guide-options { display: flex; flex-direction: column; gap: 6px; margin: 4px 0 12px 42px; }
+.guide-options button { text-align: left; padding: 8px 10px; border: 1px solid #376B7E; border-radius: 8px; background: #fff; color: #24505f; font-size: 14px; cursor: pointer; }
+.guide-options button:hover { background: #e8f1f4; }
+.guide-link { display: inline-block; margin: 0 0 12px 42px; color: #24505f; }
+.guide-toggle:focus-visible, .guide-options button:focus-visible, .lesson-head:focus-visible { outline: 3px solid #61dafb !important; outline-offset: 2px; }
